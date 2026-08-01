@@ -2,7 +2,8 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import declarative_base, sessionmaker
 
 # SQLite database URL
-DATABASE_URL = "mysql+pymysql://root:12345@localhost:3306/headphones_db"
+# DATABASE_URL = "mysql+pymysql://root:12345@localhost:3306/headphones_db"
+DATABASE_URL = "mysql://avnadmin:AVNS_s35NRpOy5edFfQRl8M9@project-lavanyakalamata54-e8a2.d.aivencloud.com:11926/defaultdb?ssl-mode=REQUIRED"
 
 # Create database engine
 engine = create_engine(
